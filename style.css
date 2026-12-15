@@ -400,3 +400,30 @@ body {
   background: #fff;
   border-radius: 10px;
 }
+.filter-left {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.sort-select {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0f172a;
+  background: #f8fafc;
+  cursor: pointer;
+}
+
+.badge-night {
+  background: #312e81;
+  color: #e0e7ff;
+}
+
+.badge-weekend {
+  background: #fce7f3;
+  color: #be185d;
+}
