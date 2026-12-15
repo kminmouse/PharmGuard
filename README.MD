@@ -3,7 +3,7 @@
 공공데이터포털의 전국 약국 정보를 기반으로 현재 영업 중인 약국을 실시간 판별하고, 인앱 도보 길찾기 및 개인 맞춤형 복용·알레르기 정보를 관리할 수 있는 웹 애플리케이션입니다.
 
 ## 🔗 배포 주소
-- **GitHub Pages:** https://kminmouse.github.io/여기에-레포명-입력/
+- **GitHub Pages:** https://kminmouse.github.io/PharmGuard/
 
 ## 🛠️ 기술 스택
 - **Frontend:** Vanilla JavaScript (ES Modules), HTML5, CSS3
